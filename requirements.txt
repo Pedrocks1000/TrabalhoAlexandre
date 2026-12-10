@@ -1,7 +1,10 @@
 tensorflow
-opencv-python
+opencv-python-headless
 numpy
+pandas
 matplotlib
 scikit-learn
 jupyter
 ipykernel
+
+
